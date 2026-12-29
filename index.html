@@ -3,7 +3,7 @@
 <title>Master Plan</title><link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#12161c);--card:light-dark(#fff,#1b2129);--ink:light-dark(#17202c,#edf0f4);--mut:light-dark(#5a6470,#a3adba);--line:light-dark(#dfe1e4,#323b47);--soft:light-dark(#eceded,#28303b);--navy:light-dark(#17335c,#0d1e38);--blue:light-dark(#1f5fa8,#5b9be0);--org:light-dark(#e07a1f,#e8893a);--red:light-dark(#c4302b,#ee6a63);--redb:light-dark(#fbe6e4,#43211f);--amb:light-dark(#8a5a00,#f0bf5a);--ambb:light-dark(#fdf0d2,#3d3114);--grn:light-dark(#1f7a45,#5cc48a);--grnb:light-dark(#e0f3e7,#173424);--sel:light-dark(#e4edf8,#20324a)}
+:root{color-scheme:light dark;--on:light-dark(#0f2a4a,#1f5fa8);--navy2:light-dark(#173a63,#12304f);--bg:light-dark(#f3f5f8,#0d1117);--card:light-dark(#fff,#161b22);--ink:light-dark(#16191f,#e9edf2);--mut:light-dark(#5f6672,#a3abb7);--line:light-dark(#e1e4e9,#2a323e);--soft:light-dark(#eceff3,#252d38);--navy:light-dark(#0f2a4a,#0b1f38);--blue:light-dark(#1f5fa8,#5b9be0);--org:light-dark(#e07a1f,#e8893a);--red:light-dark(#c4302b,#ee6a63);--redb:light-dark(#fbe6e4,#43211f);--amb:light-dark(#8a5a00,#f0bf5a);--ambb:light-dark(#fdf0d2,#3d3114);--grn:light-dark(#1f7a45,#5cc48a);--grnb:light-dark(#e0f3e7,#173424);--sel:light-dark(#eaf2fc,#1b2a3d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans Thai","Noto Sans Thai",Tahoma,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
@@ -13,7 +13,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 h1{font-size:clamp(23px,3vw,32px);line-height:1.25;font-weight:700;margin:0;text-wrap:balance}h2{font-size:18px;line-height:1.35;margin:0;font-weight:600}p{margin:0}
 .src{font-size:13px;color:var(--mut)}.mut{color:var(--mut)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-header{background:var(--navy);color:#fff}
+header{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff}
 .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding-block:14px 10px}
 .top b{font-size:19px;font-weight:600}.top small{display:block;font-size:13px;color:#c3d0e2;font-weight:400}
 .seg{display:flex;flex-wrap:wrap;gap:4px;background:#ffffff1f;border-radius:10px;padding:4px;margin-left:auto}
@@ -45,7 +45,7 @@ ol.act b{display:block;font-weight:600}ol.act button{border:0;background:none;co
 .gr{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 84px;gap:10px;align-items:center;padding:6px 0;font-size:14px;border-top:1px solid var(--line)}.gr span:last-child{text-align:right;font-weight:600}
 .mach{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px}
 .mach button{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 12px;text-align:left;line-height:1.3;border-bottom-width:4px}
-.mach b{font-size:17px;display:block}.mach span{font-size:13px;color:var(--mut)}.mach [aria-pressed=true]{background:var(--navy);color:#fff}.mach [aria-pressed=true] span{color:#d5deeb}
+.mach b{font-size:17px;display:block}.mach span{font-size:13px;color:var(--mut)}.mach [aria-pressed=true]{background:var(--on);color:#fff}.mach [aria-pressed=true] span{color:#d5deeb}
 .mach .c-over{border-bottom-color:var(--red)}.mach .c-full{border-bottom-color:#e0a21c}.mach .c-free{border-bottom-color:#35a164}.mach .c-none{border-bottom-color:var(--mut)}
 .ver{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.ver>div{border-radius:10px;padding:12px 16px}.ver b{display:block;font-size:22px;line-height:1.3}.ver span{font-size:14px}
 .ctl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:14px}.ctl label,.ctl>span{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -77,7 +77,7 @@ ol.act li,ol.act li:first-child{padding:0;border-top:1px solid var(--line)}ol.ac
 @media(max-width:900px){.top{flex-wrap:wrap}.seg{margin:0;order:2;width:100%}.seg button{flex:1;padding:4px 6px;min-height:42px;text-align:center}.seg button span{display:block}nav{order:3}.ti{padding:0}.kpi div:last-child{grid-column:1/-1}}
 @media(max-width:720px){.card{padding:10px 12px}.mr{grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;min-height:44px}.g{grid-template-columns:20px minmax(0,1fr) auto auto;gap:1px 8px;padding:6px 0}.g .when{grid-column:auto}.g .gb{height:14px}.btns button,.mach button,.more,input[type=search]{min-height:42px}}
 
-.rs{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}.rs .btns button{display:inline-flex;gap:6px;align-items:center}.rs .btns{background:var(--card);border:1px solid var(--line)}.rs .btns [aria-pressed=true]{background:var(--navy);color:#fff}.tag{font-size:11px;border-radius:10px;padding:0 7px;background:var(--soft);color:var(--mut);font-weight:500}.tag.now{background:var(--grnb);color:var(--grn)}.tag.dr{background:var(--ambb);color:var(--amb)}
+.rs{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}.rs .btns button{display:inline-flex;gap:6px;align-items:center}.rs .btns{background:var(--card);border:1px solid var(--line)}.rs .btns [aria-pressed=true]{background:var(--on);color:#fff}.tag{font-size:11px;border-radius:10px;padding:0 7px;background:var(--soft);color:var(--mut);font-weight:500}.tag.now{background:var(--grnb);color:var(--grn)}.tag.dr{background:var(--ambb);color:var(--amb)}
 .bar.two2{height:18px}.bar.two2 u{border-radius:3px}.bar.two2 u.o,.bar.two2 u.r{bottom:8px}.bar.two2 u.k{top:12px;background:var(--grn)}.bar s.td{background:var(--blue);width:2px}.mr .d{white-space:nowrap}
 .dy{display:flex;align-items:flex-end;gap:4px;height:112px;position:relative;margin-top:16px}.dy>span{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:11px;color:var(--mut);max-width:44px}.dy i{width:100%;background:var(--grn);border-radius:3px 3px 0 0;min-height:1px}.dy b{font-weight:500;color:var(--ink)}
 .pg{position:relative;height:12px;background:var(--soft);border-radius:4px;overflow:hidden}.pg u{position:absolute;top:0;bottom:0;left:0;background:var(--grn)}
@@ -86,12 +86,17 @@ ol.act li,ol.act li:first-child{padding:0;border-top:1px solid var(--line)}ol.ac
 select{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 10px;min-height:36px}
 @media(max-width:720px){.mr{grid-template-columns:minmax(0,1fr) auto auto}.yr{grid-template-columns:minmax(0,1fr) auto auto;gap:3px 10px;padding:8px 0}.yr.h,.yr .hm{display:none}.yr .yw{grid-column:1/-1;order:9}.rs .btns button{min-height:42px}}
 #lock{position:fixed;inset:0;z-index:99;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#102a4b,#183964)}#lock[hidden]{display:none}#lock form{width:min(100%,380px);display:grid;gap:14px;background:#fff;color:#14171c;border-radius:16px;padding:30px 28px;color-scheme:light}#lock h2{margin:0;font-size:24px}#lock p{margin:0;color:#5b616b}#lock input[type=password]{font-size:18px;width:100%;min-height:52px;padding:0 16px;border:1px solid #c9ced6;border-radius:10px;background:#fff;color:#14171c}#lock button{font-weight:700;font-size:17px;min-height:52px;border:0;border-radius:10px;background:#257de0;color:#fff}#lock label{display:flex;gap:10px;align-items:center;min-height:32px}#lock label input{width:20px;height:20px}#lock #err{color:#b62f2b;min-height:24px}
-</style></head><body>
+.ib{background:#ffffff1a;border:1px solid #ffffff38;color:#fff;border-radius:8px;padding:0;width:38px;height:38px;display:grid;place-items:center;margin-bottom:8px;flex:none}.ib:hover{background:#ffffff33}
+:root[data-theme=dark] .btns [aria-pressed=true]{background:#3a4555}:root[data-theme=dark] .rs .btns [aria-pressed=true]{background:var(--on)}
+@media(max-width:900px){.ib{margin:0 0 0 auto;order:1;width:42px;height:42px}}
+</style><script>(()=>{let t;try{t=localStorage.getItem('fgdash-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))})()</script></head><body>
 <div id="lock"><form id="lf"><h2>Master Plan</h2><p>ใส่รหัสผ่านเพื่อดูข้อมูล</p><input type="password" id="pw" aria-label="รหัสผ่าน" autocomplete="current-password" required><label><input type="checkbox" id="rm"> จำไว้ในเครื่องนี้</label><button>เข้าดู</button><p id="err" role="alert"></p></form></div>
-<header><div class="w top"><div class="ti"><b>Master Plan</b><small id="sub"></small></div><nav id="nav"></nav><div class="seg" id="seg"></div></div></header>
+<header><div class="w top"><div class="ti"><b>Master Plan</b><small id="sub"></small></div><nav id="nav"></nav><div class="seg" id="seg"></div><button class="ib" id="theme" title="สลับโหมดสว่าง/มืด" aria-label="สลับโหมดสว่าง/มืด"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 10.2A6 6 0 0 1 5.8 2.5a6 6 0 1 0 7.7 7.7z" fill="currentColor"/></svg></button></div></header>
 <main class="w" id="app"></main>
-<script src="data.js?v=202612291454f4ae"></script>
+<script src="data.js?v=2026122914590db6"></script>
 <script>
+addEventListener('storage',e=>{if(e.key==='fgdash-theme'&&e.newValue)document.documentElement.setAttribute('data-theme',e.newValue)});
+document.getElementById('theme').onclick=()=>{const e=document.documentElement,n=e.getAttribute('data-theme')==='dark'?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('fgdash-theme',n)}catch(x){}};
 function start(M,open){
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),f=(n,d=0)=>(+n||0).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}),pc=(a,b)=>Math.max(0,Math.min(100,b?a/b*100:0)).toFixed(2)+'%',pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
 const TH=['','ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'],dm=s=>s?(+s.slice(8,10))+' '+TH[+s.slice(5,7)]:'–',sum=(a,g)=>a.reduce((x,y)=>x+g(y),0);
